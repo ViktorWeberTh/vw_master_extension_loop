@@ -10,5 +10,10 @@
 		"james-heinrich/getid3" : ">=1.9",
 		"renanbr/bibtex-parser" : ">=2.1.2",
 		"ryakad/pandoc-php" : "~1.0"
+	},
+	"config": {
+		"allow-plugins": {
+			"composer/installers": true
+		}
 	}
 }

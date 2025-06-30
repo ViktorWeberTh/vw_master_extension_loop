@@ -123,7 +123,11 @@
 		"SpecialLoopNgSpice": "includes/LoopNgSpice.php",
 		"LoopComment": "includes/LoopComment.php",
 		"SpecialLoopPagesNotInStructure": "includes/LoopStructure.php",
-		"SpecialLoopSearch": "includes/LoopSearch.php"
+		"SpecialLoopSearch": "includes/LoopSearch.php",
+		"TranslationInfoHelper": "includes/TranslationInfoHelper.php",
+		"TranslationLanguages": "includes/TranslationLanguages.php",
+		"SimpleTranslationStats": "includes/SimpleTranslationStats.php"
+
 	},
 	"Hooks": {
 		"LoadExtensionSchemaUpdates":[
@@ -352,7 +356,10 @@
 				"loopwikieditor-loop-content-quizlet",
 				"loopscreenshot",
 				"loopwikieditor-loop-snippets-accordion",
-				"loopwikieditor-loop-snippets-syntaxhighlight"
+				"loopwikieditor-loop-snippets-syntaxhighlight",
+				"loopwikieditor-loop-translations",
+				"loopwikieditor-loop-languages",
+				"loopwikieditor-loop-select-text-for-translation"
 			]
 		},
 		"loop.feedback.js": {

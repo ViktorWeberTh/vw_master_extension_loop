@@ -754,8 +754,34 @@ var customizeWikiEditor = function () {
                                         }
                                     },
                                 }
-                            } // end of snippets
+                            }, // end of snippets
 
+							'loop-translations': {
+								labelMsg: 'loopwikieditor-loop-translations',
+								type: 'select',
+								list: {
+									'loop-languages': {
+										labelMsg: 'loopwikieditor-loop-languages',
+										action: {
+											type: 'encapsulate',
+											options: {
+												pre: '<languages/>'
+											}
+										}
+									},
+									'loop-select-text-for-translation': {
+										labelMsg: 'loopwikieditor-loop-select-text-for-translation',
+										action: {
+											type: 'encapsulate',
+											options: {
+												pre: '<translate>',
+												peri: "Text",
+												post: '</translate>'
+											}
+										}
+									},
+								}
+							}, // end of translation
                         } // end of tools
                     }
                 }
